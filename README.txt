@@ -1,13 +1,10 @@
-BiGGiE WRAPPED MOBILE TRIAL 0.1
+BiGGiE Wrapped Mobile Trial 0.3
 
-1. Unzip these files into a GitHub repository root (index.html, app.js, sw.js, manifest.webmanifest, icon.svg).
-2. In GitHub repository Settings > Pages, choose Deploy from a branch, main, /(root), Save.
-3. Open the HTTPS GitHub Pages URL on Android Chrome; choose Install app or Add to Home screen.
-4. Start by adding entries to Databases. Then enter Beers and Activities logs.
-5. Backups: Backup > Download JSON backup; upload the file to your private OneDrive folder manually. Restore via JSON file picker.
-6. This is a prototype: other log categories, automated OneDrive sync, statistics, custom logo and themes are not yet implemented.
-7. Data is stored in browser IndexedDB, per device and origin. Do not clear Chrome site data without exporting a backup.
-8. GitHub Pages is public. NEVER upload personal data or JSON backups to the repository.
-
-UPDATE 0.2: Back up v0.1 JSON before updating. Replace repository files in the SAME repository; keep the SAME GitHub Pages URL. Do not clear browser data, uninstall, or create a new repo. IndexedDB upgrades from version 1 to 2 and preserves existing stores. Confirm existing records before new entry. If needed use Backup > Restore JSON.
-New logs: Coffees, Burgers, Screen, REST, Training, Driving, Train, Subway, Flights, Outfits, PS5. Spotify and Statistics remain Coming Soon.
+IMPORTANT: Before updating, export JSON from the currently installed app and save it to private OneDrive.
+Update files in the SAME GitHub repository and keep the same URL and browser. Do not clear Chrome site data or uninstall.
+New: Origin for train/subway/flights, venue type, walk log, search filters and alphabetical listings, wardrobe outfit labels, company category filtering, Activity Title required.
+IndexedDB schema upgrades from 2 to 3 without deleting existing stores. Old entries without new fields remain intact.
+Upload all files from this ZIP to the repository root, including extra.js; overwrite existing files. GitHub Pages should deploy automatically.
+After deployment, reopen the app on Android with internet, check existing records and new Walk tab. If old version persists, refresh site in Chrome.
+Backup is manual: JSON export > OneDrive upload. Do not put personal backups in the public repository.
+Spotify and Statistics remain Coming Soon.
