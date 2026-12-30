@@ -1,10 +1,9 @@
-BiGGiE Wrapped Mobile Trial 0.3
+BiGGiE Wrapped Mobile Trial 0.4
 
-IMPORTANT: Before updating, export JSON from the currently installed app and save it to private OneDrive.
-Update files in the SAME GitHub repository and keep the same URL and browser. Do not clear Chrome site data or uninstall.
-New: Origin for train/subway/flights, venue type, walk log, search filters and alphabetical listings, wardrobe outfit labels, company category filtering, Activity Title required.
-IndexedDB schema upgrades from 2 to 3 without deleting existing stores. Old entries without new fields remain intact.
-Upload all files from this ZIP to the repository root, including extra.js; overwrite existing files. GitHub Pages should deploy automatically.
-After deployment, reopen the app on Android with internet, check existing records and new Walk tab. If old version persists, refresh site in Chrome.
-Backup is manual: JSON export > OneDrive upload. Do not put personal backups in the public repository.
-Spotify and Statistics remain Coming Soon.
+UPDATING SAFELY
+1. In your currently installed app, Backup > Download JSON backup. Upload to private OneDrive.
+2. Replace ALL existing files in your SAME GitHub repository root with these extracted files. Do not upload the ZIP or place files in a subfolder.
+3. Wait for GitHub Pages deployment. Refresh the website in Android Chrome, then reopen installed app. Do not uninstall or clear site data.
+4. Check saved entries and Beer log Presentation. If anything is missing, stop and preserve your JSON backup.
+
+Version 0.4 adds Bottle/Can/Glass/Pint Presentation in Beer logs and searchable, categorized, alphabetically sorted, collapsed, 12-at-a-time database lists. Existing data stores are preserved by IndexedDB schema upgrade 3 to 4.
