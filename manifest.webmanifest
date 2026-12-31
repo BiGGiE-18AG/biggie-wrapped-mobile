@@ -1,17 +1,1 @@
-{
-  "name": "BiGGiE's Wrapped Mobile Trial",
-  "short_name": "BiGGiE Wrapped",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#08142b",
-  "theme_color": "#08142b",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
-}
+{"name":"BiGGiE's Wrapped Mobile Trial","short_name":"BiGGiE Wrapped","start_url":"./","scope":"./","display":"standalone","background_color":"#08142b","theme_color":"#08142b","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
